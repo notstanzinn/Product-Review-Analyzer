@@ -195,7 +195,7 @@ Dataset source: [Amazon Reviews Polarity — Fast.ai](https://course.fast.ai/dat
 Upload `product_review_analysis.ipynb` to Google Colab, or open it directly from GitHub:
 
 ```
-File → Open Notebook → GitHub → notstanzinn/Cache-Simulator-in-CPP
+File → Open Notebook → GitHub → notstanzinn/Product-Review-Analyzer
 ```
 
 ### Step 3 — Mount Google Drive
